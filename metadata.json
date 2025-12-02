@@ -1,0 +1,5 @@
+{
+  "name": "ShadowVault",
+  "description": "An offline-first knowledge extraction tool. Mine data from the grid (AI) and store it locally for offline access. Cyberpunk aesthetic.",
+  "requestFramePermissions": []
+}
